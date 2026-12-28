@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Once Upon a Time | Everything Under One Roof</title>
-    <meta name="description" content="Discover lovely finds for your home, beauty, jewellery, gifts and everyday needs at Once Upon a Time.">
+    <meta name="description" content="Discover beautiful jewellery, makeup, household essentials, gifts, kitchen products and more at Once Upon a Time.">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,14 +39,17 @@
             🛍️ Cart <span id="cart-count">0</span>
         </button>
 
-        <button class="menu-button" onclick="toggleMenu()" aria-label="Toggle navigation">
+        <button class="menu-button" onclick="toggleMenu()" aria-label="Open menu">
             ☰
         </button>
     </header>
 
     <main>
-        <!-- HOME -->
+
+        <!-- HOME SECTION -->
+
         <section class="hero" id="home">
+
             <div class="hero-content">
                 <span class="eyebrow">WELCOME TO YOUR HAPPY PLACE ✨</span>
 
@@ -66,7 +69,7 @@
                 </div>
 
                 <div class="hero-note">
-                    <span>💗</span> Lovely finds for every little need
+                    💗 Lovely finds for every little need
                 </div>
             </div>
 
@@ -82,19 +85,25 @@
                     <div class="mini-emoji emoji-four">🎁</div>
                 </div>
             </div>
+
         </section>
 
-        <!-- CATEGORIES -->
-        <section class="section categories-section" id="categories">
+
+        <!-- CATEGORIES SECTION -->
+
+        <section class="section" id="categories">
+
             <div class="section-heading">
                 <div>
                     <span class="eyebrow">EXPLORE OUR STORE</span>
                     <h2>Shop by <span>Category</span></h2>
                 </div>
+
                 <p>Something lovely for every corner of your life.</p>
             </div>
 
             <div class="category-grid">
+
                 <button class="category-card pink" onclick="filterProducts('Household')">
                     <span>🏡</span>
                     <strong>Household</strong>
@@ -140,27 +149,36 @@
                 <button class="category-card pink" onclick="filterProducts('Stationery')">
                     <span>📚</span>
                     <strong>Stationery</strong>
-                    <small>Little creative things</small>
+                    <small>Creative little things</small>
                 </button>
+
             </div>
         </section>
 
-        <!-- PRODUCTS -->
+
+        <!-- PRODUCTS SECTION -->
+
         <section class="section products-section" id="products">
+
             <div class="section-heading">
                 <div>
                     <span class="eyebrow">A LITTLE BIT OF EVERYTHING</span>
                     <h2>Explore Our <span>Finds</span></h2>
                 </div>
+
                 <p>Discover your next favourite thing.</p>
             </div>
 
             <div class="product-tools">
-                <input type="search" id="search-input"
-                    placeholder="Search for something lovely..."
-                    aria-label="Search products">
 
-                <select id="category-filter" aria-label="Filter by category">
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="Search rings, lipstick, gifts..."
+                    aria-label="Search products"
+                >
+
+                <select id="category-filter" aria-label="Select category">
                     <option value="All">All Categories</option>
                     <option value="Household">Household</option>
                     <option value="Beauty">Beauty & Makeup</option>
@@ -171,6 +189,11 @@
                     <option value="Kitchen">Kitchen</option>
                     <option value="Stationery">Stationery</option>
                 </select>
+
+                <select id="subcategory-filter" aria-label="Select subcategory">
+                    <option value="All">All Products</option>
+                </select>
+
             </div>
 
             <div class="product-grid" id="product-grid"></div>
@@ -182,32 +205,51 @@
             <button class="reset-button" onclick="showAllProducts()">
                 View All Products
             </button>
+
         </section>
 
-        <!-- ABOUT -->
+
+        <!-- ABOUT SECTION -->
+
         <section class="about-section" id="about">
+
             <div class="about-icon">💝</div>
+
             <div>
                 <span class="eyebrow">A STORE FULL OF LITTLE JOYS</span>
+
                 <h2>Everything You Need, <span>All in One Place.</span></h2>
+
                 <p>
                     Once Upon a Time brings together everyday essentials,
                     beautiful accessories, home favourites and thoughtful gifts.
                     Explore, discover and enjoy shopping!
                 </p>
             </div>
+
         </section>
 
-        <!-- CONTACT -->
+
+        <!-- CONTACT SECTION -->
+
         <section class="contact-section" id="contact">
+
             <span class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</span>
+
             <h2>Let's Stay <span>Connected!</span></h2>
+
             <p>Have a question about a product? Get in touch with us.</p>
+
             <a href="#" id="contact-whatsapp" class="primary-button" target="_blank">
                 Chat With Us on WhatsApp 💬
             </a>
+
         </section>
+
     </main>
+
+
+    <!-- FOOTER -->
 
     <footer>
         <a href="#home" class="footer-brand">Once Upon a Time ✨</a>
@@ -215,16 +257,19 @@
         <small>© 2026 Once Upon a Time. All rights reserved.</small>
     </footer>
 
-    <!-- CART OVERLAY -->
+
+    <!-- SHOPPING CART -->
+
     <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
 
-    <!-- CART PANEL -->
     <aside class="cart-panel" id="cart-panel">
+
         <div class="cart-header">
             <div>
                 <span class="eyebrow">YOUR LOVELY FINDS</span>
                 <h2>Shopping Bag 🛍️</h2>
             </div>
+
             <button class="close-cart" onclick="closeCart()">×</button>
         </div>
 
@@ -233,17 +278,23 @@
         </div>
 
         <div class="cart-footer">
+
             <div class="cart-total">
                 <span>Subtotal</span>
                 <strong id="cart-total">Price on request</strong>
             </div>
+
             <button class="checkout-button" onclick="orderOnWhatsApp()">
                 Order on WhatsApp →
             </button>
+
             <small>Final prices can be confirmed with us.</small>
+
         </div>
+
     </aside>
 
     <script src="script.js"></script>
+
 </body>
 </html>

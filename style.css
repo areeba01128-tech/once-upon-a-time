@@ -116,13 +116,13 @@ button {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    padding: 70px 8%;
-    gap: 50px;
-    min-height: 540px;
+    padding: 50px 8%;
+    gap: 35px;
+    min-height: 560px;
 }
 
 .hero-content {
-    max-width: 560px;
+    max-width: 480px;
 }
 
 .eyebrow {

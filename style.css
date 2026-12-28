@@ -1071,4 +1071,9 @@ footer small {
         animation-duration: .01ms !important;
         transition-duration: .01ms !important;
     }
+    .logo-img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
 }

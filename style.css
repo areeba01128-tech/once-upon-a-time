@@ -60,7 +60,7 @@ button {
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-    padding: 22px 7%;
+    padding: 12px 7%;
     background: var(--cream);
     position: sticky;
     top: 0;
@@ -118,7 +118,7 @@ button {
     align-items: center;
     padding: 50px 8%;
     gap: 35px;
-    min-height: 560px;
+    min-height: 420px;
 }
 
 .hero-content {
@@ -152,7 +152,7 @@ button {
 }
 
 .logo-img {
-    width: 85px;
+    width: 120px;
     height: auto;
     object-fit: contain;
     border-radius: 0%

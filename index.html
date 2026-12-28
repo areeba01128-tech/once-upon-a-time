@@ -4,287 +4,246 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Once Upon a Time | Everything Under One Roof</title>
-
-    <meta name="description" content="Discover jewellery, makeup, crockery, gifts, grocery and everyday essentials at Once Upon a Time.">
-
+    <meta name="description" content="Discover lovely finds for your home, beauty, jewellery, gifts and everyday needs at Once Upon a Time.">
     <link rel="stylesheet" href="style.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- Announcement -->
-    <div class="announcement">
-        Beautiful finds. Everyday essentials. Everything under one roof.
+    <div class="top-strip">
+        ✨ Little things, lovely finds — all in one place! ✨
     </div>
 
-    <!-- Header -->
     <header class="header">
-
-        <a href="#" class="logo">
-            <img src="logo.png.png" alt="once upon a time logo" class="logo-img">
-            <span>Once Upon a Time</span>
-            <small>EVERYTHING UNDER ONE ROOF</small>
+        <a href="#home" class="brand">
+            <img src="logo.png.png" alt="Once Upon a Time logo">
+            <div class="brand-text">
+                <span>Once Upon a Time</span>
+                <small>EVERYTHING UNDER ONE ROOF</small>
+            </div>
         </a>
 
-        <nav class="navigation">
+        <nav class="navbar" id="navbar">
             <a href="#home">Home</a>
             <a href="#categories">Categories</a>
             <a href="#products">Our Products</a>
-            <a href="#about">About Us</a>
+            <a href="#about">About</a>
             <a href="#contact">Contact</a>
         </nav>
 
         <button class="cart-button" onclick="toggleCart()">
-            <span>Bag</span>
-            <span id="cart-count">0</span>
+            🛍️ Cart <span id="cart-count">0</span>
         </button>
 
+        <button class="menu-button" onclick="toggleMenu()" aria-label="Toggle navigation">
+            ☰
+        </button>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
+    <main>
+        <!-- HOME -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">WELCOME TO YOUR HAPPY PLACE ✨</span>
 
-        <div class="hero-content">
+                <h1>
+                    Find Your Little
+                    <span>Something Special!</span>
+                </h1>
 
-            <span class="eyebrow">WELCOME TO ONCE UPON A TIME</span>
+                <p>
+                    From everyday essentials to lovely surprises,
+                    discover things that make life a little more beautiful.
+                </p>
 
-            <h1>
-                Little Things.<br>
-                Lovely Finds.<br>
-                <span>Endless Possibilities.</span>
-            </h1>
+                <div class="hero-actions">
+                    <a href="#products" class="primary-button">Explore Collection →</a>
+                    <a href="#categories" class="secondary-button">Browse Categories</a>
+                </div>
 
-            <p>
-                From everyday essentials to beautiful little treasures,
-                discover everything you love in one place.
+                <div class="hero-note">
+                    <span>💗</span> Lovely finds for every little need
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="floating-label label-one">Cute finds ✨</div>
+                <div class="floating-label label-two">Made for you 💛</div>
+
+                <div class="hero-circle">
+                    <div class="hero-emoji">🛍️</div>
+                    <div class="mini-emoji emoji-one">🎀</div>
+                    <div class="mini-emoji emoji-two">🌷</div>
+                    <div class="mini-emoji emoji-three">💄</div>
+                    <div class="mini-emoji emoji-four">🎁</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="section categories-section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE OUR STORE</span>
+                    <h2>Shop by <span>Category</span></h2>
+                </div>
+                <p>Something lovely for every corner of your life.</p>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card pink" onclick="filterProducts('Household')">
+                    <span>🏡</span>
+                    <strong>Household</strong>
+                    <small>Everyday essentials</small>
+                </button>
+
+                <button class="category-card purple" onclick="filterProducts('Beauty')">
+                    <span>💄</span>
+                    <strong>Beauty & Makeup</strong>
+                    <small>Your beauty picks</small>
+                </button>
+
+                <button class="category-card yellow" onclick="filterProducts('Jewellery')">
+                    <span>💍</span>
+                    <strong>Jewellery</strong>
+                    <small>Pretty little details</small>
+                </button>
+
+                <button class="category-card aqua" onclick="filterProducts('Cleaning')">
+                    <span>🧽</span>
+                    <strong>Cleaning</strong>
+                    <small>Fresh and organised</small>
+                </button>
+
+                <button class="category-card coral" onclick="filterProducts('Gifts')">
+                    <span>🎁</span>
+                    <strong>Gifts & Toys</strong>
+                    <small>Share a little joy</small>
+                </button>
+
+                <button class="category-card lavender" onclick="filterProducts('Decor')">
+                    <span>🪴</span>
+                    <strong>Home Décor</strong>
+                    <small>Make it feel like home</small>
+                </button>
+
+                <button class="category-card aqua" onclick="filterProducts('Kitchen')">
+                    <span>🍽️</span>
+                    <strong>Kitchen</strong>
+                    <small>Useful kitchen finds</small>
+                </button>
+
+                <button class="category-card pink" onclick="filterProducts('Stationery')">
+                    <span>📚</span>
+                    <strong>Stationery</strong>
+                    <small>Little creative things</small>
+                </button>
+            </div>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="section products-section" id="products">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">A LITTLE BIT OF EVERYTHING</span>
+                    <h2>Explore Our <span>Finds</span></h2>
+                </div>
+                <p>Discover your next favourite thing.</p>
+            </div>
+
+            <div class="product-tools">
+                <input type="search" id="search-input"
+                    placeholder="Search for something lovely..."
+                    aria-label="Search products">
+
+                <select id="category-filter" aria-label="Filter by category">
+                    <option value="All">All Categories</option>
+                    <option value="Household">Household</option>
+                    <option value="Beauty">Beauty & Makeup</option>
+                    <option value="Jewellery">Jewellery</option>
+                    <option value="Cleaning">Cleaning</option>
+                    <option value="Gifts">Gifts & Toys</option>
+                    <option value="Decor">Home Décor</option>
+                    <option value="Kitchen">Kitchen</option>
+                    <option value="Stationery">Stationery</option>
+                </select>
+            </div>
+
+            <div class="product-grid" id="product-grid"></div>
+
+            <p class="empty-message" id="empty-message" hidden>
+                No products found. Try another search! 💗
             </p>
 
-            <a href="#products" class="primary-button">
-                Explore Our Collection →
-            </a>
-
-        </div>
-
-        <div class="hero-image">
-            <img
-                src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=1000"
-                alt="Beautiful lifestyle products">
-        </div>
-
-    </section>
-
-    <!-- Categories -->
-    <section class="section" id="categories">
-
-        <div class="section-heading">
-            <span class="eyebrow">EXPLORE OUR WORLD</span>
-            <h2>Shop By Category</h2>
-            <p>Something special for every corner of your life.</p>
-        </div>
-
-        <div class="category-grid">
-
-            <button class="category-card" onclick="filterProducts('Jewellery')">
-                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600" alt="Jewellery">
-                <span>Jewellery</span>
-            </button>
-
-            <button class="category-card" onclick="filterProducts('Makeup')">
-                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600" alt="Makeup">
-                <span>Beauty & Makeup</span>
-            </button>
-
-            <button class="category-card" onclick="filterProducts('Crockery')">
-                <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=600" alt="Crockery">
-                <span>Kitchen & Crockery</span>
-            </button>
-
-            <button class="category-card" onclick="filterProducts('Gifts')">
-                <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600" alt="Gifts">
-                <span>Gifts & Toys</span>
-            </button>
-
-            <button class="category-card" onclick="filterProducts('Decor')">
-                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600" alt="Home Decor">
-                <span>Home Décor</span>
-            </button>
-
-            <button class="category-card" onclick="filterProducts('Cleaning')">
-                <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=600" alt="Cleaning">
-                <span>Cleaning</span>
-            </button>
-
-            <button class="category-card" onclick="filterProducts('Grocery')">
-                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600" alt="Grocery">
-                <span>Grocery</span>
-            </button>
-
-            <button class="category-card" onclick="filterProducts('Household')">
-                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600" alt="Household">
-                <span>Household Essentials</span>
-            </button>
-
-        </div>
-
-    </section>
-
-    <!-- Products -->
-    <section class="section products-section" id="products">
-
-        <div class="section-heading">
-            <span class="eyebrow">OUR COLLECTION</span>
-            <h2>Discover Our Products</h2>
-            <p>Explore some of our everyday favourites.</p>
-        </div>
-
-        <div class="shop-tools">
-
-            <input
-                type="search"
-                id="search-input"
-                placeholder="Search for your favourite products..."
-                aria-label="Search products">
-
-            <select id="category-filter" aria-label="Filter products">
-                <option value="All">All Categories</option>
-                <option value="Jewellery">Jewellery</option>
-                <option value="Makeup">Makeup</option>
-                <option value="Crockery">Crockery</option>
-                <option value="Gifts">Gifts</option>
-                <option value="Decor">Home Décor</option>
-                <option value="Cleaning">Cleaning</option>
-                <option value="Grocery">Grocery</option>
-                <option value="Household">Household</option>
-            </select>
-
-        </div>
-
-        <div class="product-grid" id="product-grid">
-            <!-- Products will be generated using JavaScript -->
-        </div>
-
-        <p class="empty-message" id="empty-message" hidden>
-            No products found. Try another search.
-        </p>
-
-        <div class="reset-area">
-            <button class="secondary-button" onclick="showAllProducts()">
+            <button class="reset-button" onclick="showAllProducts()">
                 View All Products
             </button>
-        </div>
+        </section>
 
-    </section>
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+            <div class="about-icon">💝</div>
+            <div>
+                <span class="eyebrow">A STORE FULL OF LITTLE JOYS</span>
+                <h2>Everything You Need, <span>All in One Place.</span></h2>
+                <p>
+                    Once Upon a Time brings together everyday essentials,
+                    beautiful accessories, home favourites and thoughtful gifts.
+                    Explore, discover and enjoy shopping!
+                </p>
+            </div>
+        </section>
 
-    <!-- Promotional section -->
-    <section class="promo">
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+            <span class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</span>
+            <h2>Let's Stay <span>Connected!</span></h2>
+            <p>Have a question about a product? Get in touch with us.</p>
+            <a href="#" id="contact-whatsapp" class="primary-button" target="_blank">
+                Chat With Us on WhatsApp 💬
+            </a>
+        </section>
+    </main>
 
-        <div>
-            <span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span>
-            <h2>Find Your Everyday Favourites.</h2>
-            <p>Discover lovely products for your home, yourself and the people you love.</p>
-            <a href="#products" class="light-button">Start Exploring →</a>
-        </div>
-
-    </section>
-
-    <!-- About -->
-    <section class="section about" id="about">
-
-        <div class="about-image">
-            <img
-                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
-                alt="Beautiful home and lifestyle collection">
-        </div>
-
-        <div class="about-content">
-
-            <span class="eyebrow">OUR LITTLE STORY</span>
-
-            <h2>Welcome to Our World of Lovely Finds.</h2>
-
-            <p>
-                Once Upon a Time is a place where everyday shopping
-                becomes a little more delightful.
-            </p>
-
-            <p>
-                From beauty and jewellery to home essentials,
-                gifts and everyday necessities, we bring together
-                a variety of products under one roof.
-            </p>
-
-            <p class="tagline">
-                Everything Under One Roof.
-            </p>
-
-        </div>
-
-    </section>
-
-    <!-- Contact -->
-    <section class="contact-section" id="contact">
-
-        <span class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</span>
-
-        <h2>Let's Stay Connected.</h2>
-
-        <p>Have a question about a product or an order? Get in touch with us.</p>
-
-        <a href="#" id="contact-whatsapp" class="primary-button">
-            Contact Us on WhatsApp
-        </a>
-
-    </section>
-
-    <!-- Cart Panel -->
-    <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
-
-    <aside class="cart-panel" id="cart-panel">
-
-        <div class="cart-heading">
-            <h2>Your Shopping Bag</h2>
-            <button onclick="closeCart()" aria-label="Close cart">✕</button>
-        </div>
-
-        <div id="cart-items"></div>
-
-        <p id="cart-total" class="cart-total">Total: PKR 0</p>
-
-        <button class="primary-button checkout-button" onclick="orderOnWhatsApp()">
-            Order on WhatsApp
-        </button>
-
-    </aside>
-
-    <!-- Footer -->
-    <footer class="footer">
-
-        <h2>Once Upon a Time</h2>
-
+    <footer>
+        <a href="#home" class="footer-brand">Once Upon a Time ✨</a>
         <p>Everything Under One Roof.</p>
-
-        <div class="footer-links">
-            <a href="#home">Home</a>
-            <a href="#categories">Categories</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-        <p class="copyright">
-            © 2026 Once Upon a Time. All rights reserved.
-        </p>
-
+        <small>© 2026 Once Upon a Time. All rights reserved.</small>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- CART OVERLAY -->
+    <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
 
+    <!-- CART PANEL -->
+    <aside class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <div>
+                <span class="eyebrow">YOUR LOVELY FINDS</span>
+                <h2>Shopping Bag 🛍️</h2>
+            </div>
+            <button class="close-cart" onclick="closeCart()">×</button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <p class="cart-empty">Your shopping bag is empty 💗</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <strong id="cart-total">Price on request</strong>
+            </div>
+            <button class="checkout-button" onclick="orderOnWhatsApp()">
+                Order on WhatsApp →
+            </button>
+            <small>Final prices can be confirmed with us.</small>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
 </body>
 </html>
-
